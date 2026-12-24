@@ -6,11 +6,11 @@
 
 A little flock for your Mac. Sometimes the sheep share a dream.
 
-[Download the Mac beta](https://redfoxmakes.github.io/SuiSui/)　·　[Release notes](https://github.com/RedFoxMakes/SuiSui/releases)　·　[Feedback](https://github.com/RedFoxMakes/SuiSui/issues)
+[Download beta1 for Mac](https://redfoxmakes.github.io/SuiSui/?lang=en)　·　[Release notes](https://github.com/RedFoxMakes/SuiSui/releases)　·　[Feedback](https://github.com/RedFoxMakes/SuiSui/issues)
 
 <img src="./wake.gif" width="680" alt="Three sleepy sheep stretch and yawn one after another">
 
-0.23.3 beta1　·　macOS 13+　·　Apple silicon and Intel　·　Chinese interface
+First release　·　0.23.3 beta1　·　macOS 13+　·　Apple silicon and Intel　·　Chinese interface
 
 </div>
 
@@ -139,13 +139,11 @@ Previews use stand-ins, leave sleepers alone and give no envelopes or journal en
 
 </details>
 
-## Install and update
+## First installation and updates
 
 1. Get the universal DMG from the [download page](https://redfoxmakes.github.io/SuiSui/). The beta is locally signed and has not been notarized by Apple. macOS may block it from opening. The Intel build has not been tested on Intel hardware.
-2. Quit any running copy. Open the DMG, drag **岁岁** into Applications and launch it. The disk image also includes an installation guide.
+2. Open the DMG, drag **岁岁** into Applications and launch it. The disk image also includes an installation guide.
 3. Open **岁岁 → 检查更新…** in the menu bar. By default, the app checks daily and lets you decide whether to download and install each update.
-
-> **Coming from 0.23.1 Beta 2?** The GitHub account moved. Install the latest version manually once, or change your update feed to [https://redfoxmakes.github.io/SuiSui/latest.json](https://redfoxmakes.github.io/SuiSui/latest.json).
 
 ### What stays on your Mac
 

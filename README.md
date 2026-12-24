@@ -10,7 +10,7 @@
 
 <img src="./wake.gif" width="680" alt="三只小羊先后醒来，伸懒腰、打哈欠">
 
-0.23.3 beta1　·　macOS 13+　·　Apple 芯片与 Intel　·　中文界面
+首次发布　·　0.23.3 beta1　·　macOS 13+　·　Apple 芯片与 Intel　·　中文界面
 
 </div>
 
@@ -139,13 +139,11 @@
 
 </details>
 
-## 安装与更新
+## 首次安装与更新
 
 1. 从[下载页](https://redfoxmakes.github.io/SuiSui/)获取通用版 DMG。内测版采用本地签名，尚未通过 Apple 公证，macOS 可能会阻止打开。Intel 版尚未在真机验证。
-2. 如已运行旧版，先退出。打开 DMG，把「岁岁」拖入「应用程序」，再启动它。安装说明也在磁盘映像里。
+2. 打开 DMG，把「岁岁」拖入「应用程序」，再启动它。安装说明也在磁盘映像里。
 3. 在菜单栏打开「岁岁 → 检查更新…」。默认每天检查一次，发现新版只会提醒，是否下载和安装由你决定。
-
-> **从 0.23.1 Beta 2 升级？** GitHub 账号已更名，旧地址不再提供更新。请手动安装一次 最新版本，或将更新源改成 [https://redfoxmakes.github.io/SuiSui/latest.json](https://redfoxmakes.github.io/SuiSui/latest.json)。
 
 ### 本机数据与权限
 
