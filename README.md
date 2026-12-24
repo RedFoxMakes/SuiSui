@@ -10,7 +10,7 @@
 
 <img src="./wake.gif" width="680" alt="三只小羊先后醒来，伸懒腰、打哈欠">
 
-macOS 13+　·　Apple 芯片与 Intel　·　中文界面
+0.23.3 beta1　·　macOS 13+　·　Apple 芯片与 Intel　·　中文界面
 
 </div>
 
@@ -145,7 +145,7 @@ macOS 13+　·　Apple 芯片与 Intel　·　中文界面
 2. 如已运行旧版，先退出。打开 DMG，把「岁岁」拖入「应用程序」，再启动它。安装说明也在磁盘映像里。
 3. 在菜单栏打开「岁岁 → 检查更新…」。默认每天检查一次，发现新版只会提醒，是否下载和安装由你决定。
 
-> **从 0.23.1 Beta 2 升级？** GitHub 账号已更名，旧地址不再提供更新。请手动安装一次 Beta 3 或更高版本，或将更新源改成 [https://redfoxmakes.github.io/SuiSui/latest.json](https://redfoxmakes.github.io/SuiSui/latest.json)。
+> **从 0.23.1 Beta 2 升级？** GitHub 账号已更名，旧地址不再提供更新。请手动安装一次 最新版本，或将更新源改成 [https://redfoxmakes.github.io/SuiSui/latest.json](https://redfoxmakes.github.io/SuiSui/latest.json)。
 
 ### 本机数据与权限
 
@@ -155,8 +155,8 @@ macOS 13+　·　Apple 芯片与 Intel　·　中文界面
 
 欢迎写信给 [1746894792@qq.com](mailto:1746894792@qq.com)，或提交公开的 [Issue](https://github.com/RedFoxMakes/SuiSui/issues)。请说明操作步骤、预期效果和实际现象。截图前记得遮住个人信息。
 
-- **Beta 3** · 打开「意见反馈…」，点「复制反馈」，再粘贴到邮件或 Issue。
-- **Beta 4 预览版** · 新增「发送邮件…」，会在默认邮件应用里打开草稿，由你确认发送。没有配置邮件应用时仍可复制反馈。
+- **复制反馈** · 打开「意见反馈…」，点「复制反馈」，再粘贴到邮件或 Issue。
+- **邮件反馈** · 选择「发送邮件…」，会在默认邮件应用里打开草稿，由你确认发送。没有配置邮件应用时仍可复制反馈。
 
 反馈只包含你填写的正文、岁岁版本和 macOS 版本，不附加日志，也不会自动发送。
 

@@ -10,7 +10,7 @@ A little flock for your Mac. Sometimes the sheep share a dream.
 
 <img src="./wake.gif" width="680" alt="Three sleepy sheep stretch and yawn one after another">
 
-macOS 13+　·　Apple silicon and Intel　·　Chinese interface
+0.23.3 beta1　·　macOS 13+　·　Apple silicon and Intel　·　Chinese interface
 
 </div>
 
@@ -145,7 +145,7 @@ Previews use stand-ins, leave sleepers alone and give no envelopes or journal en
 2. Quit any running copy. Open the DMG, drag **岁岁** into Applications and launch it. The disk image also includes an installation guide.
 3. Open **岁岁 → 检查更新…** in the menu bar. By default, the app checks daily and lets you decide whether to download and install each update.
 
-> **Coming from 0.23.1 Beta 2?** The GitHub account moved. Install Beta 3 or later manually once, or change your update feed to [https://redfoxmakes.github.io/SuiSui/latest.json](https://redfoxmakes.github.io/SuiSui/latest.json).
+> **Coming from 0.23.1 Beta 2?** The GitHub account moved. Install the latest version manually once, or change your update feed to [https://redfoxmakes.github.io/SuiSui/latest.json](https://redfoxmakes.github.io/SuiSui/latest.json).
 
 ### What stays on your Mac
 
@@ -155,8 +155,8 @@ Preferences, friendship records and discoveries stay on your Mac. Window positio
 
 Email [1746894792@qq.com](mailto:1746894792@qq.com) or open a public [issue](https://github.com/RedFoxMakes/SuiSui/issues). Please describe what you did, what you expected and what happened. Remove personal details from screenshots.
 
-- **Beta 3** · Open **意见反馈…** and choose **复制反馈** to copy your report into an email or issue.
-- **Beta 4 preview** · **发送邮件…** opens a draft in your default email app. Review it there before sending. Copying still works if no mail app is configured.
+- **Copy** · Open **意见反馈…** and choose **复制反馈** to copy your report into an email or issue.
+- **Email** · **发送邮件…** opens a draft in your default email app. Review it there before sending. Copying still works if no mail app is configured.
 
 Reports contain your text, the app version and the macOS version. SuiSui does not attach logs or send the report automatically.
 
